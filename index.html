@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Rapport de Veille Stratégique : L'État des API IA en 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cover">
+        <div class="container">
+            <span class="category">Veille Technologique Avancée</span>
+            <h1>L'Infrastucture de l'Intelligence : Analyse Critique des API Generatives</h1>
+            <p class="author">Par NENE PRINCE REGISTRE • Mis à jour le 5 Mars 2026</p>
+            <div class="abstract">
+                <strong>Résumé :</strong> Ce document explore la mutation des API LLM (Large Language Models) vers des systèmes agentiques. Nous analysons l'arbitrage entre performance brute, coût énergétique et souveraineté des données.
+            </div>
+        </div>
+    </header>
+
+    <main class="container content">
+        
+        <nav class="toc">
+            <h3>Sommaire</h3>
+            <ul>
+                <li><a href="#intro">I. Le Changement de Paradigme</a></li>
+                <li><a href="#tech">II. Analyse Technique : Inférence & Latence</a></li>
+                <li><a href="#benchmarks">III. Benchmarks et Comparaisons</a></li>
+                <li><a href="#future">IV. Perspectives : Vers l'IA Multimodale</a></li>
+            </ul>
+        </nav>
+
+        <section id="intro">
+            <h2>I. Le Changement de Paradigme : De la Requête à l'Agent</h2>
+            <p>
+                L'année 2025 a marqué la fin de l'IA "statutaire". Auparavant, une API se contentait de répondre à une question (Input/Output). Aujourd'hui, les API comme celles d'Anthropic (Claude 3.5/4) ou d'OpenAI (GPT-4o/o1) intègrent des capacités de <strong>"Computer Use"</strong> ou de <strong>"Reasoning Tokens"</strong>.
+            </p>
+            <p>
+                La recherche montre que l'efficacité ne dépend plus seulement du nombre de paramètres, mais de la capacité du modèle à décomposer une tâche complexe en sous-tâches autonomes via des appels d'outils (Tool Calling).
+            </p>
+            <figure>
+                <img src="https://via.placeholder.com/800x400?text=Graphique+Evolution+Agents" alt="Graphique de l'évolution des agents">
+                <figcaption>Figure 1 : Croissance de l'utilisation des fonctions "Tool Use" dans les requêtes API (2024-2026).</figcaption>
+            </figure>
+        </section>
+
+        <section id="tech">
+            <h2>II. Analyse Technique : Inférence, Latence et Context Windows</h2>
+            <p>
+                Un point critique de notre veille concerne la <strong>Fenêtre de Contexte (Context Window)</strong>. Avec l'arrivée de Gemini 1.5 Pro et ses 2 millions de tokens, le paradigme du RAG (Retrieval-Augmented Generation) est remis en question.
+            </p>
+            <ul>
+                <li><strong>La Latence (TTFT) :</strong> Le "Time To First Token" est devenu l'indicateur clé pour les applications de chat vocal en temps réel.</li>
+                <li><strong>Le Fine-Tuning :</strong> De plus en plus d'API permettent un réglage fin sur des données propriétaires sans compromettre la sécurité du modèle de base.</li>
+            </ul>
+        </section>
+
+        <section id="benchmarks">
+            <h2>III. Benchmarks et Comparaison de l'Écosystème</h2>
+            <p>Voici une synthèse de nos recherches sur les leaders actuels du marché :</p>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Modèle / API</th>
+                        <th>Point Fort</th>
+                        <th>Coût (1M Tokens)</th>
+                        <th>Sécurité / Compliance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>GPT-4o</strong></td>
+                        <td>Vitesse & Vision</td>
+                        <td>$5.00 / $15.00</td>
+                        <td>SOC2, HIPAA</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Claude 3.5 Sonnet</strong></td>
+                        <td>Code & Nuance</td>
+                        <td>$3.00 / $15.00</td>
+                        <td>Forte éthique (Constitutional AI)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Llama 3.1 (Groq API)</strong></td>
+                        <td>Vitesse extrême</td>
+                        <td>$0.05 - $0.20</td>
+                        <td>Open Source (Auto-hébergement possible)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mistral Large 2</strong></td>
+                        <td>Souveraineté EU</td>
+                        <td>Tarifs compétitifs</td>
+                        <td>RGPD Compliant</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="future">
+            <h2>IV. Perspectives : Vers l'IA Multimodale et l'Inférence Temps Réel</h2>
+            <p>
+                La recherche en profondeur montre que nous sortons de l'ère du "Texte-vers-Texte". Les nouvelles API (comme <strong>GPT-4o</strong> ou <strong>Gemini 1.5 Flash</strong>) sont nativement multimodales. Cela signifie qu'elles ne traduisent pas une image en texte pour la comprendre, mais qu'elles "voient" les pixels directement.
+            </p>
+
+            <div class="analysis-box">
+                <h3>Points clés de l'évolution 2026 :</h3>
+                <ul>
+                    <li><strong>Omnimodalité :</strong> Capacité de traiter simultanément l'audio, la vidéo et le texte dans un seul flux de données (Stream).</li>
+                    <li><strong>Souveraineté des données :</strong> L'émergence d'API européennes comme <strong>Mistral</strong> ou <strong>Kyutai (Moshi)</strong> offre des alternatives aux géants américains pour la confidentialité RGPD.</li>
+                    <li><strong>Coût de l'Inférence :</strong> On observe une chute de 80% des prix sur les petits modèles (SLM - Small Language Models) qui deviennent plus intelligents que les gros modèles d'il y a deux ans.</li>
+                </ul>
+            </div>
+
+            <p>
+                Enfin, la question de l'<strong>éthique et des garde-fous (Guardrails)</strong> est devenue technique. Les développeurs n'utilisent plus seulement un prompt, mais des API de modération spécialisées pour filtrer les hallucinations et les biais en millisecondes avant que l'utilisateur ne voie la réponse.
+            </p>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusion Générale</h2>
+            <p>
+                Cette veille démontre que l'avantage compétitif ne réside plus dans l'accès à l'IA, mais dans l'<strong>orchestration</strong> de ces API. Le futur appartient aux systèmes capables de choisir dynamiquement le meilleur modèle (le moins cher ou le plus rapide) selon la complexité de la requête.
+            </p>
+            <div class="signature">
+                <hr>
+                <p><em>Fin du rapport de veille stratégique - Mars 2026</em></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Veille Technologique - Exercice de Recherche en Profondeur</p>
+    </footer>
+
+</body>
+</html>

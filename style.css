@@ -1,0 +1,125 @@
+/* Variables de couleurs */
+:root {
+    --text-color: #1a1a1a;
+    --bg-color: #fdfdfd;
+    --accent-color: #2563eb; /* Bleu pro */
+    --border-color: #e5e7eb;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Charter', 'Georgia', serif;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header & Couverture */
+.cover {
+    background-color: #ffffff;
+    padding: 80px 0;
+    border-bottom: 3px solid var(--text-color);
+    margin-bottom: 60px;
+}
+
+.category {
+    text-transform: uppercase;
+    color: var(--accent-color);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 { font-size: 3rem; line-height: 1.1; margin: 20px 0; }
+.author { color: #6b7280; font-family: sans-serif; }
+
+.abstract {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+/* Navigation Sommaire */
+.toc {
+    background: #fff;
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    margin-bottom: 50px;
+}
+
+.toc h3 { margin-top: 0; font-family: sans-serif; }
+.toc ul { list-style: none; padding-left: 0; }
+.toc a { color: var(--accent-color); text-decoration: none; }
+
+/* Contenu */
+h2 {
+    font-family: sans-serif;
+    font-size: 1.8rem;
+    margin-top: 60px;
+    border-left: 5px solid var(--accent-color);
+    padding-left: 15px;
+}
+
+p { margin-bottom: 25px; font-size: 1.1rem; }
+
+/* Tableaux */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 40px 0;
+    font-family: sans-serif;
+    font-size: 0.95rem;
+}
+/* Boîte d'analyse spéciale pour la section IV */
+.analysis-box {
+    background: #f0f7ff;
+    border: 1px solid #cce3ff;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.analysis-box h3 {
+    margin-top: 0;
+    color: #1e40af;
+    font-size: 1.2rem;
+}
+
+.analysis-box ul {
+    padding-left: 20px;
+}
+
+.analysis-box li {
+    margin-bottom: 10px;
+}
+
+/* Style de conclusion */
+.signature {
+    margin-top: 80px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+.data-table th, .data-table td {
+    padding: 15px;
+    border: 1px solid var(--border-color);
+}
+
+.data-table th { background: #f9fafb; text-align: left; }
+.data-table tr:nth-child(even) { background: #f9fafb; }
+
+/* Images */
+img { width: 100%; height: auto; border-radius: 4px; }
+figcaption { text-align: center; color: #6b7280; font-size: 0.9rem; margin-top: 10px; }
